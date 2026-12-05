@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FLOW mark: three flowing bars. Adaptive icon foreground (108dp canvas). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#F5F3E8" android:pathData="M39.96,33.41 H68.04 A4.68,4.68 0 0 1 68.04,42.77 H39.96 A4.68,4.68 0 0 1 39.96,33.41 Z" />
+    <path android:fillColor="#F5F3E8" android:pathData="M39.96,49.32 H57.96 A4.68,4.68 0 0 1 57.96,58.68 H39.96 A4.68,4.68 0 0 1 39.96,49.32 Z" />
+    <path android:fillColor="#D4F45B" android:pathData="M39.96,65.23 H47.88 A4.68,4.68 0 0 1 47.88,74.59 H39.96 A4.68,4.68 0 0 1 39.96,65.23 Z" />
+</vector>

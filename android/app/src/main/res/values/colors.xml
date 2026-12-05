@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FLOW cream, shown behind the first Flutter frame. -->
+    <color name="flow_cream">#F5F3E8</color>
+    <!-- Adaptive launcher icon background. -->
+    <color name="flow_forest">#183D32</color>
+</resources>
